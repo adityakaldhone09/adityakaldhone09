@@ -1,114 +1,98 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=170&section=header&text=ADITYA%20KALDHONE&fontSize=40&fontColor=FFFFFF&fontAlignY=38&desc=AI%20ENGINEERING%20%7C%20FULL-STACK%20%7C%20CYBERSECURITY&fontAlign=50&descAlignY=60&descSize=15&color=0:0F172A,50:4338CA,100:06B6D4" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=210&section=header&text=Aditya%20Kaldhone&fontSize=48&fontColor=ffffff&fontAlignY=40&desc=AI%20Engineer%20%7C%20Full-Stack%20Developer%20%7C%20Cybersecurity&descSize=18&descAlignY=58&color=0:0f172a,50:312e81,100:0891b2" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=500&lines=Building+Intelligent+Systems;Exploring+RAG+%26+LLMs;AI+%7C+ML+%7C+Full-Stack+%7C+Cybersecurity" />
+<p>
+  <a href="mailto:adityakaldhone9@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/adityakaldhone09">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=adityakaldhone09&style=for-the-badge&color=0891b2&label=PROFILE+VIEWS" alt="Profile views" />
+</p>
 
-<br/>
-
-<a href="mailto:adityakaldhone9@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
-<a href="https://github.com/adityakaldhone09"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" /></a>
-<a href="https://www.linkedin.com/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-<img src="https://komarev.com/ghpvc/?username=adityakaldhone09&style=flat-square&color=7C3AED&label=VISITORS" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=620&lines=Building+intelligent+AI+systems;Working+with+LLMs+and+RAG;Creating+secure+full-stack+products" />
 
 </div>
 
-## 👨‍💻 About Me
+## About
 
-<img align="right" width="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adityakaldhone09&layout=donut&theme=tokyonight&hide_border=true" />
+Computer Science Engineering student specializing in cybersecurity at **Pune, Maharashtra**, with an **Artificial Intelligence minor from IIT Ropar**. I build practical AI products, retrieval-augmented systems, and full-stack applications with a focus on clean architecture and real-world impact.
 
-- 🎓 CSE Engineering — Cybersecurity
-- 📍 Pune, Maharashtra, India
-- 🤖 AI Engineering, LLMs & RAG
-- 🧠 Machine Learning & Deep Learning
-- 🌐 Full-Stack Development
-- 🎓 AI Minor — IIT Ropar
+- Exploring **LLMs, RAG, NLP, and machine learning**
+- Building applications across **Python, JavaScript, and TypeScript**
+- Interested in **secure systems, threat awareness, and application security**
+- Open to internships, collaborations, and meaningful open-source projects
 
-<br clear="right"/>
+## Technology
 
-## ⚡ Tech Stack
+### Languages
 
-<div align="center">
+<img src="https://skillicons.dev/icons?i=python,c,cpp,java,javascript,typescript&theme=dark" />
 
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=python,cpp,c,java,js,ts&theme=dark" />
-
-**AI/ML **
+### AI & Data
 
 <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark" />
-<img src="https://img.shields.io/badge/RAG-7C3AED?style=flat-square" />
-<img src="https://img.shields.io/badge/LLMs-6366F1?style=flat-square" />
-<img src="https://img.shields.io/badge/NLP-0891B2?style=flat-square" />
+&nbsp;
+<img src="https://img.shields.io/badge/RAG-312E81?style=for-the-badge" />
+<img src="https://img.shields.io/badge/LLMs-4338CA?style=for-the-badge" />
+<img src="https://img.shields.io/badge/NLP-0E7490?style=for-the-badge" />
+<img src="https://img.shields.io/badge/pgvector-4169E1?style=for-the-badge" />
 
-**Frontend & Backend**
+### Web & Platforms
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,nodejs,express,fastapi&theme=dark" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,nodejs,express,fastapi,postgres,mongodb,redis,docker,git,github,linux&theme=dark" />
 
-**Databases & DevOps**
+### Cybersecurity
 
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,supabase,redis,docker,git,github,linux&theme=dark" />
+<img src="https://img.shields.io/badge/Network_Security-0F766E?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Web_Security-B91C1C?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Threat_Intelligence-6D28D9?style=for-the-badge" />
 
-<img src="https://img.shields.io/badge/pgvector-4169E1?style=flat-square" />
-<img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square" />
-<img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma" />
+## Featured Work
 
-**Cybersecurity**
+| Project | Overview | Technology |
+|:--|:--|:--|
+| [**AlphaNexus**](https://github.com/adityakaldhone09/AlphaNexus) | Intelligent financial research and market analytics platform using RAG and predictive data analysis. | RAG, Python, pgvector |
+| [**Pragyan**](https://github.com/adityakaldhone09/Pragyan) | AI-powered career recommendation and assessment platform. | AI, ML, Embeddings |
+| [**Shriram Automobiles**](https://github.com/adityakaldhone09/shriramautomobiles) | Full-stack two-wheeler service, parts, maintenance, and repair platform. | Full Stack |
+| [**SecurePass**](https://github.com/adityakaldhone09/SecurePass) | Password and credential security project. | Security, Python |
 
-<img src="https://img.shields.io/badge/Network%20Security-0891B2?style=flat-square" />
-<img src="https://img.shields.io/badge/Web%20Security-DC2626?style=flat-square" />
-<img src="https://img.shields.io/badge/Threat%20Intelligence-7C3AED?style=flat-square" />
-
+<div align="center">
+  <a href="https://github.com/adityakaldhone09?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore_All_Repositories-0891B2?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
 </div>
 
-## 🚀 Featured Projects
+## GitHub Activity
 
 <div align="center">
 
-<a href="https://github.com/adityakaldhone09/Pragyan">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=adityakaldhone09&repo=Pragyan&theme=tokyonight&hide_border=true" />
-</a>
-<a href="https://github.com/adityakaldhone09/shriramautomobiles">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=adityakaldhone09&repo=shriramautomobiles&theme=tokyonight&hide_border=true" />
-</a>
-
-<a href="https://github.com/adityakaldhone09?tab=repositories">
-<img src="https://img.shields.io/badge/ALPHANEXUS-Explore%20Repositories-6366F1?style=for-the-badge&logo=github" />
-</a>
-
-</div>
-
-| Project | Focus |
-|---|---|
-| 🧠 **AlphaNexus** | Financial AI · Hybrid RAG · BM25 · pgvector · RRF |
-| 🎯 **Pragyan** | AI Career Recommendation · Assessment · Embeddings |
-| 🏍️ **Shriram Automobiles** | Full Stack · Automotive Platform · Service Management |
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=adityakaldhone09&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adityakaldhone09&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=adityakaldhone09&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adityakaldhone09&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 
 <br/>
 
-### 🔥 70-day longest streak
-
-**September 13 – November 21, 2026**
-
-<img width="65%" src="https://streak-stats.demolab.com?user=adityakaldhone09&theme=tokyonight&hide_border=true&ring=8B5CF6&fire=06B6D4" />
+<img width="70%" src="https://streak-stats.demolab.com?user=adityakaldhone09&theme=tokyonight&hide_border=true&ring=22D3EE&fire=0891B2&currStreakLabel=22D3EE" />
 
 </div>
+
+## Currently
+
+- Building **AI-driven research and analytics systems**
+- Strengthening **RAG pipelines, embeddings, and vector search**
+- Practicing **application security and defensive engineering**
+- Learning through **IIT Ropar AI Minor coursework**
 
 ---
 
 <div align="center">
 
-**Let's connect and build something impactful.**
+**Have an idea or opportunity? Let's build something useful.**
 
-<a href="mailto:adityakaldhone9@gmail.com">Email</a> · <a href="https://github.com/adityakaldhone09">GitHub</a> · <a href="https://www.linkedin.com/">LinkedIn</a>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=85&section=footer&color=0:06B6D4,50:4338CA,100:0F172A" />
+<a href="mailto:adityakaldhone9@gmail.com">
+  <img src="https://img.shields.io/badge/Start_a_Conversation-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
 </div>
