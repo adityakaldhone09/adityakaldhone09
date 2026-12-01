@@ -69,12 +69,13 @@ Computer Science Engineering student specializing in cybersecurity at **Pune, Ma
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=adityakaldhone09&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adityakaldhone09&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+<a href="https://github.com/adityakaldhone09?tab=overview">
+  <img width="100%" src="https://ghchart.rshah.org/0891b2/adityakaldhone09" alt="GitHub contribution activity for Aditya Kaldhone" />
+</a>
 
 <br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=adityakaldhone09&theme=tokyonight&hide_border=true&ring=22D3EE&fire=0891B2&currStreakLabel=22D3EE" />
+<img width="70%" src="https://streak-stats.demolab.com?user=adityakaldhone09&theme=tokyonight&hide_border=true&ring=22D3EE&fire=0891B2&currStreakLabel=22D3EE" alt="GitHub contribution streak for Aditya Kaldhone" />
 
 </div>
 
