@@ -57,7 +57,6 @@ Computer Science Engineering student specializing in cybersecurity at **Pune, Ma
 | [**AlphaNexus**](https://github.com/adityakaldhone09/AlphaNexus) | Intelligent financial research and market analytics platform using RAG and predictive data analysis. | RAG, Python, pgvector |
 | [**Pragyan**](https://github.com/adityakaldhone09/Pragyan) | AI-powered career recommendation and assessment platform. | AI, ML, Embeddings |
 | [**Shriram Automobiles**](https://github.com/adityakaldhone09/shriramautomobiles) | Full-stack two-wheeler service, parts, maintenance, and repair platform. | Full Stack |
-| [**SecurePass**](https://github.com/adityakaldhone09/SecurePass) | Password and credential security project. | Security, Python |
 
 <div align="center">
   <a href="https://github.com/adityakaldhone09?tab=repositories">
