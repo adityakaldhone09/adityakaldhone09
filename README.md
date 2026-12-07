@@ -86,7 +86,6 @@ Computer Science Engineering student specializing in cybersecurity at **Pune, Ma
 - Learning through **IIT Ropar AI Minor coursework**
 
 ---
-
 <div align="center">
 
 **Have an idea or opportunity? Let's build something useful.**
