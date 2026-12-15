@@ -77,14 +77,12 @@ Computer Science Engineering student specializing in cybersecurity at **Pune, Ma
 <img width="70%" src="https://streak-stats.demolab.com?user=adityakaldhone09&theme=tokyonight&hide_border=true&ring=22D3EE&fire=0891B2&currStreakLabel=22D3EE" alt="GitHub contribution streak for Aditya Kaldhone" />
 
 </div>
-
 ## Currently
 
 - Building **AI-driven research and analytics systems**
 - Strengthening **RAG pipelines, embeddings, and vector search**
 - Practicing **application security and defensive engineering**
 - Learning through **IIT Ropar AI Minor coursework**
-
 ---
 <div align="center">
 
