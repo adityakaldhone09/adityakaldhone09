@@ -113,8 +113,7 @@
 <br/><br/>
 
 <p>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=adityakaldhone09&show_icons=true&theme=tokyonight&hide_border=true&title_color=22D3EE&icon_color=0891B2&bg_color=0f172a" alt="GitHub stats for Aditya Kaldhone" />
-  <img width="49%" src="https://streak-stats.demolab.com?user=adityakaldhone09&theme=tokyonight&hide_border=true&ring=22D3EE&fire=0891B2&currStreakLabel=22D3EE&background=0f172a" alt="GitHub contribution streak for Aditya Kaldhone" />
+  <img width="65%" src="https://github-readme-stats.vercel.app/api?username=adityakaldhone09&show_icons=true&theme=tokyonight&hide_border=true&title_color=22D3EE&icon_color=0891B2&bg_color=0f172a" alt="GitHub stats for Aditya Kaldhone" />
 </p>
 
 </div>
