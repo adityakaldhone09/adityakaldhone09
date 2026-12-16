@@ -77,6 +77,7 @@ Computer Science Engineering student specializing in cybersecurity at **Pune, Ma
 <img width="70%" src="https://streak-stats.demolab.com?user=adityakaldhone09&theme=tokyonight&hide_border=true&ring=22D3EE&fire=0891B2&currStreakLabel=22D3EE" alt="GitHub contribution streak for Aditya Kaldhone" />
 
 </div>
+
 ## Currently
 
 - Building **AI-driven research and analytics systems**
@@ -91,5 +92,6 @@ Computer Science Engineering student specializing in cybersecurity at **Pune, Ma
 <a href="mailto:adityakaldhone9@gmail.com">
   <img src="https://img.shields.io/badge/Start_a_Conversation-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
+
 
 </div>
