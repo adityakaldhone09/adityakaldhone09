@@ -118,9 +118,7 @@
 </p>
 
 </div>
-
 ---
-
 <div align="center">
 
 **Have an idea or opportunity? Let's build something useful.**
