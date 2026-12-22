@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=210&section=header&text=Aditya%20Kaldhone&fontSize=48&fontColor=ffffff&fontAlignY=40&desc=AI%20Engineer%20%7C%20Full-Stack%20Developer%20%7C%20Cybersecurity&descSize=18&descAlignY=58&color=0:0f172a,50:312e81,100:0891b2" alt="Aditya Kaldhone — AI Engineer, Full-Stack Developer, Cybersecurity" />
 
 <p>
-  
+
   <a href="mailto:adityakaldhone9@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
