@@ -12,7 +12,6 @@
   </a>
   <img src="https://komarev.com/ghpvc/?username=adityakaldhone09&style=for-the-badge&color=0891b2&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
-
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=620&lines=Building+intelligent+AI+systems;Working+with+LLMs+and+RAG;Creating+secure+full-stack+products" alt="Animated tagline" />
 
 </div>
