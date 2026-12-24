@@ -110,7 +110,6 @@
 </a>
 
 <br/><br/>
-
 <p>
   <img width="65%" src="https://github-readme-stats.vercel.app/api?username=adityakaldhone09&show_icons=true&theme=tokyonight&hide_border=true&title_color=22D3EE&icon_color=0891B2&bg_color=0f172a" alt="GitHub stats for Aditya Kaldhone" />
 </p>
