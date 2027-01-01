@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=210&section=header&text=Aditya%20Kaldhone&fontSize=48&fontColor=ffffff&fontAlignY=40&desc=AI%20Engineer%20%7C%20Full-Stack%20Developer%20%7C%20Cybersecurity&descSize=18&descAlignY=58&color=0:0f172a,50:312e81,100:0891b2" alt="Aditya Kaldhone — AI Engineer, Full-Stack Developer, Cybersecurity" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=210&section=header&text=Aditya%20Kaldhone&fontSize=48&fontColor=ffffff&fontAlignY=40&desc=AI%20Engineer%20%7C%20Full-Stack%20Developer&descSize=18&descAlignY=58&color=0:0f172a,50:312e81,100:0891b2" alt="Aditya Kaldhone — AI Engineer, Full-Stack Developer" />
 
 <p>
   <a href="mailto:adityakaldhone9@gmail.com">
@@ -12,7 +12,7 @@
   <img src="https://komarev.com/ghpvc/?username=adityakaldhone09&style=for-the-badge&color=0891b2&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=620&lines=Building+intelligent+AI+systems;Working+with+LLMs+and+RAG;Creating+secure+full-stack+products" alt="Animated tagline" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=620&lines=Building+intelligent+AI+systems;Working+with+LLMs+and+RAG;Building+full-stack+applications" alt="Animated tagline" />
 
 </div>
 
@@ -23,12 +23,11 @@
     <td width="55%" valign="top">
       <h3>About</h3>
       <p>
-        Computer Science Engineering student specializing in cybersecurity in <strong>Pune, Maharashtra</strong>, with an <strong>Artificial Intelligence minor from IIT Ropar</strong>. I build practical AI products, retrieval-augmented systems, and full-stack applications with a focus on clean architecture and real-world impact.
+        Computer Science Engineering student in <strong>Pune, Maharashtra</strong>, with an <strong>Artificial Intelligence minor from IIT Ropar</strong>. I build practical AI products, retrieval-augmented systems, and full-stack applications with a focus on clean architecture and real-world impact.
       </p>
       <ul>
         <li>Exploring <strong>LLMs, RAG, NLP, and machine learning</strong></li>
         <li>Building applications across <strong>Python, JavaScript, and TypeScript</strong></li>
-        <li>Interested in <strong>secure systems, threat awareness, and application security</strong></li>
         <li>Open to internships, collaborations, and meaningful open-source projects</li>
       </ul>
     </td>
@@ -37,7 +36,6 @@
       <ul>
         <li>Building <strong>AI-driven research and analytics systems</strong></li>
         <li>Strengthening <strong>RAG pipelines, embeddings, and vector search</strong></li>
-        <li>Practicing <strong>application security and defensive engineering</strong></li>
         <li>Learning through <strong>IIT Ropar AI Minor coursework</strong></li>
       </ul>
     </td>
@@ -75,14 +73,9 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>Platforms &amp; Cybersecurity</h3>
+      <h3>Databases &amp; Tools</h3>
       <p>
         <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,docker,git,github,linux&theme=dark" alt="PostgreSQL, MongoDB, Redis, Docker, Git, GitHub, Linux" />
-      </p>
-      <p>
-        <img src="https://img.shields.io/badge/Network_Security-0F766E?style=for-the-badge" alt="Network Security" />
-        <img src="https://img.shields.io/badge/Web_Security-B91C1C?style=for-the-badge" alt="Web Security" />
-        <img src="https://img.shields.io/badge/Threat_Intelligence-6D28D9?style=for-the-badge" alt="Threat Intelligence" />
       </p>
     </td>
   </tr>
