@@ -1,6 +1,7 @@
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=210&section=header&text=Aditya%20Kaldhone&fontSize=48&fontColor=ffffff&fontAlignY=40&desc=AI%20Engineer%20%7C%20Full-Stack%20Developer%20%7C%20Cybersecurity&descSize=18&descAlignY=58&color=0:0f172a,50:312e81,100:0891b2" alt="Aditya Kaldhone — AI Engineer, Full-Stack Developer, Cybersecurity" />
+
 <p>
   <a href="mailto:adityakaldhone9@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
@@ -10,6 +11,7 @@
   </a>
   <img src="https://komarev.com/ghpvc/?username=adityakaldhone09&style=for-the-badge&color=0891b2&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
+
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=620&lines=Building+intelligent+AI+systems;Working+with+LLMs+and+RAG;Creating+secure+full-stack+products" alt="Animated tagline" />
 
 </div>
@@ -90,7 +92,9 @@
 
 | Project | Overview | Technology |
 |:--|:--|:--|
+| [**BriefReady**](https://github.com/adityakaldhone09/BriefReady) | A six-stage AI pipeline turns vague client requirements into structured briefs. Clients and freelancers can then negotiate proposals and track milestones. | `FastAPI` `React` `TypeScript` `Gemini` `MongoDB` |
 | [**AlphaNexus**](https://github.com/adityakaldhone09/AlphaNexus) | Intelligent financial research and market analytics platform using RAG and predictive data analysis. | `RAG` `Python` `pgvector` |
+| [**ShikshaSetu**](https://github.com/adityakaldhone09/ShikshaSetu) | Workforce development platform that identifies skill gaps, recommends learning paths, and generates assessment questions from training documents for trainer review. | `FastAPI` `React` `TypeScript` `Gemini` `RAG` |
 | [**Pragyan**](https://github.com/adityakaldhone09/Pragyan) | AI-powered career recommendation and assessment platform. | `AI` `ML` `Embeddings` |
 | [**Shriram Automobiles**](https://github.com/adityakaldhone09/shriramautomobiles) | Full-stack two-wheeler service, parts, maintenance, and repair platform. | `Full Stack` |
 
@@ -109,12 +113,15 @@
 </a>
 
 <br/><br/>
+
 <p>
   <img width="65%" src="https://github-readme-stats.vercel.app/api?username=adityakaldhone09&show_icons=true&theme=tokyonight&hide_border=true&title_color=22D3EE&icon_color=0891B2&bg_color=0f172a" alt="GitHub stats for Aditya Kaldhone" />
 </p>
 
 </div>
+
 ---
+
 <div align="center">
 
 **Have an idea or opportunity? Let's build something useful.**
